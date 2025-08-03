@@ -1,0 +1,23 @@
+Command: (Improve Performance)
+
+
+cmd package compile -m speed -f package.name
+
+cmd package bg-dexopt-job
+
+(If you want to know what this command do, 
+this commands compile the files of an app/game that
+you choose and make it faster to run and 
+optimize it's performance, don't worry it's 
+safe it'll be either work for your device or not work)
+
+
+
+Optional:
+(This command will maintain the performance 
+but it might cause heating)
+
+cmd power set-fixed-performance-mode-enabled (true/false) 
+
+True-Enabled
+False-Disabled
